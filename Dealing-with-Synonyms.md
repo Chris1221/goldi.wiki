@@ -1,0 +1,1 @@
+How to use the synonym function and what it does.
